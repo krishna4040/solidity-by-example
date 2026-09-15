@@ -1,6 +1,13 @@
-# Variable Declaration
+# State Variable Declaration - Contract level
 ```code
 <type> <visibility> <modifiers> <variableName> = <initialValue>;
+```
+
+# Local Variable Declaration - Function level
+local variables only execute during function execution, so they cannot have visibility and modifiers
+
+```code
+<type> <data_location> <variable_name> = <initialValue>;
 ```
 
 # Function Declaration
@@ -8,6 +15,7 @@
 function functionName(<parameters>)
     <visibility>
     <stateMutability>
+    <inheritence>
     <modifiers>
     returns (<returnTypes>)
 {
@@ -39,4 +47,11 @@ function functionName(<parameters>)
 | --------- | ---------------- |
 | `constant` | compile time  |
 | `immutable`  | construtor time |
+
+## Memory location
+| Keyword  | Rule                |
+| -------- | ------------------- |
+| storage  | state variable      |
+| memory   | variable in memeory |
+| calldata | for function args   |
 
